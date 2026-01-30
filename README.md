@@ -1,3 +1,8 @@
-#Práctica GitHub DAW
+## Autor
 
-Repositorio de prueba para aprender Git y GitHub en Debian
+Miguel Gago 
+
+##Fecha 
+30/01/2026
+
+
